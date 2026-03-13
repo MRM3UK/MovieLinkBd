@@ -1,0 +1,15 @@
+{
+  "name": "MovieLinkBD",
+  "description": "MovieLinkBD - Bangla, Hindi, English Movies & Web Series with direct download links",
+  "manifestVersion": 2,
+  "pluginClassName": "com.movielinkbd.MovieLinkBDPlugin",
+  "status": 1,
+  "version": 1,
+  "iconUrl": "https://pub-617befbbe17849a7b9b4f00fb565023a.r2.dev/20230820_074030.png",
+  "apiVersion": 3,
+  "tvTypes": ["Movie", "TvSeries", "Anime", "AnimeMovie"],
+  "authors": ["MovieLinkBD"],
+  "repositoryUrl": "",
+  "requiresResources": false,
+  "language": "bn"
+}

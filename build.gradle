@@ -1,0 +1,27 @@
+// use an integer for version numbers
+version = 1
+
+cloudstream {
+    // All of these properties are optional, you can safely remove them
+
+    description = "MovieLinkBD - Bangla, Hindi, English Movies & Series with direct download links"
+    authors = listOf("MovieLinkBD")
+
+    /**
+    * Status int as the following:
+    * 0: Down
+    * 1: Ok
+    * 2: Slow
+    * 3: Beta only
+    * */
+    status = 1
+
+    tvTypes = listOf(
+        "Movie",
+        "TvSeries",
+        "AnimeMovie",
+        "Anime",
+    )
+
+    iconUrl = "https://pub-617befbbe17849a7b9b4f00fb565023a.r2.dev/20230820_074030.png"
+}
